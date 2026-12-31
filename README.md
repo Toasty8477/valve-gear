@@ -1,3 +1,5 @@
+# This repository has moved to [tangled.org](https://tangled.org/toasty8477.tngl.sh)
+
 # Valve Gear
 
 ## What is it?
